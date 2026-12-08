@@ -1,4 +1,8 @@
-# 🎙️ ASR 语音识别学习路线（Learning Path）
+<p align="right"><strong>中文</strong> | <a href="./README_EN.md">English</a></p>
+
+# 听径 · Speech Atlas
+
+语音识别学习路线
 
 > 一份面向自动语音识别（ASR）方向的系统化学习路线 + 每日学习记录仓库。
 > 配套教材：《ASR 技术基础知识培训文档》（8 章 + 附录）。
